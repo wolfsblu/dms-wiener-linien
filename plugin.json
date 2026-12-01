@@ -3,6 +3,7 @@
   "name": "Wiener Linien",
   "description": "Track departure times of Wiener Linien public transit",
   "version": "1.0.0",
+  "requires_dms": ">=2.0.0",
   "license": "MIT",
   "author": "Lukas Wolfsberger",
   "icon": "directions_transit",
