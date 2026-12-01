@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -96,7 +97,7 @@ PluginComponent {
             id: hpill
             spacing: Theme.spacingS
 
-            DankIcon {
+            DIcon {
                 name: "directions_transit"
                 size: Theme.iconSizeSmall
                 color: root.trackedStops.length === 0
@@ -160,7 +161,7 @@ PluginComponent {
     verticalBarPill: Component {
         Column {
             spacing: Theme.spacingXXS
-            DankIcon {
+            DIcon {
                 name: "directions_transit"
                 size: Theme.iconSizeSmall
                 color: root.trackedStops.length === 0
@@ -258,7 +259,7 @@ PluginComponent {
                                     spacing: Theme.spacingXS
                                     leftPadding: Theme.spacingXS
 
-                                    DankIcon {
+                                    DIcon {
                                         name: "place"
                                         size: Theme.iconSizeSmall
                                         color: Theme.primary
@@ -299,7 +300,7 @@ PluginComponent {
                                         }
 
                                         // Barrier-free icon
-                                        DankIcon {
+                                        DIcon {
                                             visible: modelData.barrierFree
                                             name: "accessible"
                                             size: Theme.iconSizeSmall

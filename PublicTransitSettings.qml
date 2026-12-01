@@ -4,6 +4,7 @@ import "data/stations.js" as StationsData
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -270,7 +271,7 @@ PluginSettings {
                             anchors.verticalCenter: parent.verticalCenter
                             width: 28; height: 28; radius: width / 2
                             color: _rmMouse.containsMouse ? Theme.errorHover : "transparent"
-                            DankIcon { name: "close"; size: Theme.iconSizeSmall; color: Theme.error; anchors.centerIn: parent }
+                            DIcon { name: "close"; size: Theme.iconSizeSmall; color: Theme.error; anchors.centerIn: parent }
                             MouseArea {
                                 id: _rmMouse
                                 anchors.fill: parent
@@ -382,7 +383,7 @@ PluginSettings {
             }
 
             // ---- Search field ----
-            DankTextField {
+            DTextField {
                 id: _searchField
                 width: pickerCol.width
                 placeholderText: "Search station..."
@@ -424,7 +425,7 @@ PluginSettings {
                             anchors.rightMargin: Theme.spacingS
                             spacing: Theme.spacingS
 
-                            DankIcon {
+                            DIcon {
                                 visible: _searchResult.hasTracked
                                 name: "check_circle"
                                 size: Theme.iconSizeSmall
